@@ -10,3 +10,10 @@ Welcome to the FoundationPress wiki!
 - [ ] Flex-Video, including different video vendors.
 
 ## Documentation
+- [ ] Load doc pages/sections into Markdown files
+- [ ] Implement Panini
+- [ ] Docs Layout
+
+## Gulp
+- [ ] Migrate to Gulp 4
+- [ ] Add Babel/ES2015 Transpiling
