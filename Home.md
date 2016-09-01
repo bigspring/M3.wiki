@@ -2,7 +2,7 @@
 
 ## M3 Roadmap
 
--[] test
+- [] test
 
 [FoundationPress Roadmap](https://github.com/olefredrik/FoundationPress/wiki/Roadmap)
 
