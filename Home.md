@@ -2,7 +2,8 @@
 
 ## M3 Roadmap
 
-- [] test
+- [ ] Builder functions
+- [ ] Content shortcodes
 
 [FoundationPress Roadmap](https://github.com/olefredrik/FoundationPress/wiki/Roadmap)
 
