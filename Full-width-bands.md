@@ -1,6 +1,6 @@
 Full width band sections used for CTA's etc.
 
-`  <section class="m3-band primary">
+`<section class="m3-band primary">
 <div class="m3-band-content-container">
   <header>
     <h2>Primary band title</h2>
