@@ -1,5 +1,7 @@
 Monolith ships with a few functions to make content loops easier.
 
-## Grids
-
-`monolith_grid('medium-up-3')`
+<?php monolith_build( array('layout' => 'snippets', 'part' => 'snippet') ); ?>
+<?php monolith_grid( 'snippet'); ?>
+<?php monolith_accordion(); ?>
+<?php monolith_list(); ?>
+<?php monolith_tabs(); ?>
