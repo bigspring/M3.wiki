@@ -1,5 +1,10 @@
 Full width band sections used for CTA's etc. Examples of these can be found in the kitchen-sink.php and _kitchen-sink.scss
 
+Background colours are defined in the section class element:
+class="m3-band primary"
+class="m3-band secondary"
+class="m3-band grey"
+
 ```
 <section class="m3-band primary">
 <div class="m3-band-content-container">
