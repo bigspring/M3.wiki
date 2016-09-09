@@ -1,4 +1,4 @@
-Full width band sections used for CTA's etc.
+Full width band sections used for CTA's etc. Examples of these can be found in the kitchen-sink.php and _kitchen-sink.scss
 
 ```
 <section class="m3-band primary">
