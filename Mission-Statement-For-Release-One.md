@@ -1,6 +1,6 @@
 ### Templates
 
-The following templates should be available from the offset:
+The following templates must be available by default:
 
 * frontpage
 * standard page
@@ -12,19 +12,35 @@ The following templates should be available from the offset:
 
 Additionally there should be a kitchen sink for kicking off the styling process.
 
+### Layouts
+
+The following layouts must be available by default and accessible via the Builder:
+
+* content
+* snippets
+* cards
+* accordion
+* fullwidth bands
+
 ### Content
 
-The following content types should be available via the WYSIWYG, available in multiple layouts where practical:
+The following content types must be available, shortcode-driven and accessible via the WYSIWYG editor with multiple layout options where practical:
 
 * pages
 * child pages
 * gallery
 * lists
+* panels
+* hr
 
 ### Blog Settings
 
-The following should be editable from WP admin:
+The following must be editable from WP admin:
 
-* Main site title
-* Blog title
-* Contact details (address, phone, email)
+* main site title
+* blog title
+* contact details
+* * address
+* * phone
+* * email
+* social media
