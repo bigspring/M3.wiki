@@ -40,7 +40,7 @@ The following must be editable from WP admin:
 * main site title
 * blog title
 * contact details
-* * address
-* * phone
-* * email
+    * address
+    * phone
+    * email
 * social media
