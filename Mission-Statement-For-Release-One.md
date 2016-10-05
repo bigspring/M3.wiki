@@ -14,7 +14,7 @@ Additionally there should be a kitchen sink for kicking off the styling process.
 
 ### Layouts
 
-The following layouts must be available by default and accessible via the Builder:
+The following layouts must be available by default and accessible via the Builder, with no-result handling:
 
 * content
 * snippets
