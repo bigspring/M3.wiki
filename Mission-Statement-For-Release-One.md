@@ -33,7 +33,6 @@ The following shortcodes must be available, and accessible via the WYSIWYG edito
 * gallery
 * lists
 * panels
-* -hr-
 * fullwidth bands
 * blockquote
 * button
@@ -44,7 +43,7 @@ The following shortcodes must be available, and accessible via the WYSIWYG edito
 
 ### Navigation
 
-The navigation dropdowns should work. The nav should work on mobile and ipad.
+The navigation dropdowns should work. The nav should work on small, medium, large and extra large screen resolutions.
 
 ### Blog Settings
 
