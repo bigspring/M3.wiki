@@ -35,6 +35,10 @@ The following content types must be available, shortcode-driven and accessible v
 * panels
 * hr
 
+### Navigation
+
+The navigation dropdowns should work. The nav should work on mobile and ipad.
+
 ### Blog Settings
 
 The following must be editable from WP admin:
