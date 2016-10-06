@@ -49,7 +49,7 @@ The navigation dropdowns should work. The nav should work on small, medium, larg
 
 The following must be editable from WP admin:
 
-* main site title
+* blog description
 * blog title
 * contact details
     * address
