@@ -26,7 +26,7 @@ The following layouts must be available by default and accessible via the Builde
 
 ### Content
 
-The following content types must be available, shortcode-driven and accessible via the WYSIWYG editor with multiple layout options where practical:
+The following shortcodes must be available, and accessible via the WYSIWYG editor with multiple layout options where practical:
 
 * pages
 * child pages
@@ -34,6 +34,7 @@ The following content types must be available, shortcode-driven and accessible v
 * lists
 * panels
 * hr
+* fullwidth bands
 
 ### Navigation
 
