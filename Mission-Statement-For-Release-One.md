@@ -40,6 +40,7 @@ The following shortcodes must be available, and accessible via the WYSIWYG edito
 * intro
 * accordion
 * columns
+* tabs
 
 ### Navigation
 
