@@ -5,7 +5,7 @@ The following templates must be available by default:
 * frontpage
 * standard page
 * fullwidth page
-* post loop
+* home
 * single post
 * 404
 * search results
