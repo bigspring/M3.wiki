@@ -33,14 +33,14 @@ The following shortcodes must be available, and accessible via the WYSIWYG edito
 * gallery
 * lists
 * panels
-* fullwidth bands
 * blockquote
 * button
 * address
 * intro
 * accordion
-* columns
 * tabs
+* columns
+* fullwidth bands
 
 ### Navigation
 
