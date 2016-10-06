@@ -21,6 +21,8 @@ The following layouts must be available by default and accessible via the Builde
 * cards
 * accordion
 * fullwidth bands
+* list
+* tabs
 
 ### Content
 
